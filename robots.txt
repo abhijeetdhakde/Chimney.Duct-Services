@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://abhijeetdhakde.github.io/Chimney.Duct-Services/sitemap.xml
